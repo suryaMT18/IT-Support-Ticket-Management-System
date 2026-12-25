@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #243447;
+  background: #f5f7f9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-smooth: always;
+  --rio-navy: #172F4F;
+  --rio-primary-text: #243447;
+  --rio-secondary-text: #64748B;
+  --rio-page: #F5F7F9;
+  --rio-white: #FFFFFF;
+  --rio-accent: #176B57;
+  --rio-border: #E2E8F0;
+  --rio-active: #EAF0F5;
+  --rio-success: #16865B;
+  --rio-warning: #D69E36;
+  --rio-error: #D9534F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 0;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(23, 107, 87, 0.24);
+  outline-offset: 2px;
+}
+
+.field {
+  @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-400 transition focus:border-brand-blue focus:ring-2 focus:ring-brand-light;
+}
+
+.field-label {
+  @apply mb-1.5 block text-sm font-semibold text-ink;
+}
+
+.panel {
+  @apply rounded-2xl border border-slate-200 bg-white shadow-panel;
+}
+
+.alert-error {
+  @apply rounded-2xl border border-error/20 bg-error/5 p-3 text-sm text-error;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-brand-blue px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-navy disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-ink transition hover:border-slate-300 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-60;
+}
